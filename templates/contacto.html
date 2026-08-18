@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{ title }}</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">BELSTAR</div>
+
+        <nav>
+            <a href="{{ url_for('index') }}">Inicio</a>
+            <a href="{{ url_for('sobre') }}">Sobre Nosotros</a>
+            <a href="{{ url_for('contacto') }}" class="active">Contáctenos</a>
+        </nav>
+    </header>
+
+
+    <!-- CONTACTO -->
+    <main class="contact-page">
+
+        <section class="contact-intro">
+
+            <div class="contact-heading">
+                <span>HABLEMOS DE TU PIEL</span>
+
+                <h1>
+                    Estamos aquí<br>
+                    <em>para ayudarte.</em>
+                </h1>
+
+                <p>
+                    Cada piel es diferente. Cuéntanos qué necesitas y
+                    te ayudaremos a encontrar una rutina que se adapte
+                    a ti.
+                </p>
+            </div>
+
+
+            <div class="contact-info">
+
+                <div class="contact-info-item">
+                    <div class="contact-icon">✦</div>
+
+                    <div>
+                        <h3>Atención personalizada</h3>
+                        <p>
+                            Resolvemos tus dudas sobre productos,
+                            rutinas y cuidado de la piel.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="contact-info-item">
+                    <div class="contact-icon">♡</div>
+
+                    <div>
+                        <h3>Cuida tu piel</h3>
+                        <p>
+                            Encuentra recomendaciones pensadas para
+                            las necesidades de tu piel.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FORMULARIO -->
+        <section class="contact-form-card">
+
+            <div class="form-title">
+                <span>CONTÁCTANOS</span>
+
+                <h2>Cuéntanos, ¿en qué podemos ayudarte?</h2>
+            </div>
+
+
+            {% if enviado %}
+
+            <div class="alert-success">
+                <strong>¡Mensaje enviado!</strong>
+                <br>
+                Gracias por comunicarte con BELSTAR.
+            </div>
+
+            {% endif %}
+
+
+            <form method="POST">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="nombre">
+                            Nombre Completo
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            placeholder="Ana María"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="correo">
+                            Correo Electrónico
+                        </label>
+
+                        <input
+                            type="email"
+                            id="correo"
+                            name="correo"
+                            placeholder="correo@ejemplo.com"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="mensaje">
+                        ¿Cómo podemos ayudarte?
+                    </label>
+
+                    <textarea
+                        id="mensaje"
+                        name="mensaje"
+                        rows="6"
+                        placeholder="Escribe aquí tu pregunta o consulta..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button type="submit">
+                    Enviar mensaje
+                    <span>→</span>
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        &copy; 2026 BELSTAR Skincare. Todos los derechos reservados.
+    </footer>
+
+</body>
+</html>

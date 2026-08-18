@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{ title }}</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="logo">
+            BELSTAR
+        </div>
+
+        <nav>
+
+            <a href="{{ url_for('index') }}">
+                Inicio
+            </a>
+
+            <a href="{{ url_for('sobre') }}" class="active">
+                Sobre Nosotros
+            </a>
+
+            <a href="{{ url_for('contacto') }}">
+                Contáctenos
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- SOBRE BELSTAR -->
+    <main class="about-page">
+
+
+        <!-- PRESENTACIÓN -->
+        <section class="about-intro">
+
+            <div class="about-intro-text">
+
+                <span class="about-label">
+                    NUESTRA FILOSOFÍA
+                </span>
+
+                <h1>
+                    La belleza comienza<br>
+                    <em>cuando te cuidas.</em>
+                </h1>
+
+                <p>
+                    En <strong>BELSTAR</strong> creemos que cuidar tu piel
+                    es mucho más que seguir una rutina. Es regalarte un
+                    momento para ti, escuchar lo que tu piel necesita y
+                    convertir el cuidado diario en un ritual de bienestar.
+                </p>
+
+            </div>
+
+
+            <div class="about-symbol">
+
+                <div class="symbol-inner">
+
+                    <span>BELSTAR</span>
+
+                    <strong>✦</strong>
+
+                    <small>
+                        SKINCARE
+                    </small>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- NUESTRA HISTORIA -->
+        <section class="about-story">
+
+            <div class="story-title">
+
+                <span>
+                    QUIÉNES SOMOS
+                </span>
+
+                <h2>
+                    Ciencia y naturaleza<br>
+                    en equilibrio.
+                </h2>
+
+            </div>
+
+
+            <div class="story-content">
+
+                <p>
+                    En BELSTAR combinamos la innovación del cuidado
+                    dermatológico con el poder de los ingredientes
+                    inspirados en la naturaleza.
+                </p>
+
+                <p>
+                    Creamos productos pensados para acompañar las
+                    diferentes necesidades de la piel, buscando siempre
+                    un equilibrio entre eficacia, suavidad y bienestar.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- VALORES -->
+        <section class="about-values-section">
+
+            <div class="values-heading">
+
+                <span>
+                    LO QUE NOS DEFINE
+                </span>
+
+                <h2>
+                    Nuestros valores
+                </h2>
+
+            </div>
+
+
+            <div class="values-grid">
+
+
+                <article class="about-value-card">
+
+                    <div class="value-top">
+
+                        <span class="value-number">
+                            01
+                        </span>
+
+                        <span class="value-symbol">
+                            ✦
+                        </span>
+
+                    </div>
+
+                    <h3>
+                        Formulación consciente
+                    </h3>
+
+                    <p>
+                        Buscamos fórmulas cuidadosas con la piel,
+                        seleccionando ingredientes que aporten una
+                        experiencia de cuidado agradable y efectiva.
+                    </p>
+
+                </article>
+
+
+                <article class="about-value-card">
+
+                    <div class="value-top">
+
+                        <span class="value-number">
+                            02
+                        </span>
+
+                        <span class="value-symbol">
+                            ♡
+                        </span>
+
+                    </div>
+
+                    <h3>
+                        Belleza responsable
+                    </h3>
+
+                    <p>
+                        Creemos en una belleza que también piensa
+                        en el mundo que nos rodea y promueve decisiones
+                        más conscientes.
+                    </p>
+
+                </article>
+
+
+                <article class="about-value-card">
+
+                    <div class="value-top">
+
+                        <span class="value-number">
+                            03
+                        </span>
+
+                        <span class="value-symbol">
+                            ❋
+                        </span>
+
+                    </div>
+
+                    <h3>
+                        Innovación
+                    </h3>
+
+                    <p>
+                        Buscamos nuevas formas de mejorar el cuidado
+                        facial y crear productos que respondan a las
+                        necesidades actuales.
+                    </p>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- CTA -->
+        <section class="about-final">
+
+            <div>
+
+                <span>
+                    DESCUBRE BELSTAR
+                </span>
+
+                <h2>
+                    Tu piel, tu ritual,<br>
+                    tu momento.
+                </h2>
+
+            </div>
+
+            <div class="about-final-action">
+
+                <p>
+                    ¿Tienes preguntas sobre nuestros productos
+                    o sobre cómo cuidar tu piel?
+                </p>
+
+                <a
+                    href="{{ url_for('contacto') }}"
+                    class="btn-action"
+                >
+                    Hablemos
+                    <span>→</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        &copy; 2026 BELSTAR Skincare.
+        Todos los derechos reservados.
+
+    </footer>
+
+
+</body>
+</html>

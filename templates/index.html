@@ -1,0 +1,260 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{ title }}</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <style>
+        /* IMAGEN PRINCIPAL */
+        .hero-decoration {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-image {
+            width: 390px;
+            height: 500px;
+            overflow: hidden;
+            border-radius: 200px 200px 25px 25px;
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.15);
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* IMÁGENES DE LAS CARACTERÍSTICAS */
+        .feature-image {
+            width: 100%;
+            height: 190px;
+            overflow: hidden;
+            border-radius: 15px;
+            margin-bottom: 22px;
+        }
+
+        .feature-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .feature-card:hover .feature-image img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">BELSTAR</div>
+
+        <nav>
+            <a href="{{ url_for('index') }}" class="active">
+                Inicio
+            </a>
+
+            <a href="{{ url_for('sobre') }}">
+                Sobre Nosotros
+            </a>
+
+            <a href="{{ url_for('contacto') }}">
+                Contáctenos
+            </a>
+        </nav>
+    </header>
+
+
+    <!-- INICIO -->
+    <main class="home-page">
+
+        <!-- HERO -->
+        <section class="home-hero">
+
+            <div class="hero-content">
+
+                <span class="hero-badge">
+                    BELLEZA · CUIDADO · NATURALEZA
+                </span>
+
+                <h1>
+                    Tu piel merece<br>
+                    <em>sentirse increíble.</em>
+                </h1>
+
+                <p>
+                    Descubre una nueva forma de cuidar tu piel con
+                    productos inspirados en la naturaleza y pensados
+                    para acompañarte todos los días.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="{{ url_for('contacto') }}" class="btn-action">
+                        Contáctanos
+                        <span>→</span>
+                    </a>
+
+                    <a href="{{ url_for('sobre') }}" class="btn-secondary">
+                        Conoce BELSTAR
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- IMAGEN PRINCIPAL -->
+            <div class="hero-decoration">
+
+                <div class="hero-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=700&q=80"
+                        alt="Productos de cuidado facial BELSTAR">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CARACTERÍSTICAS -->
+        <section class="home-features">
+
+            <div class="section-heading">
+
+                <span>POR QUÉ BELSTAR</span>
+
+                <h2>
+                    Cuidado que se siente,<br>
+                    belleza que se nota.
+                </h2>
+
+            </div>
+
+
+            <div class="features-grid">
+
+
+                <!-- CARACTERÍSTICA 1 -->
+                <div class="feature-card">
+
+                    <div class="feature-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=600&q=80"
+                            alt="Ingredientes naturales para el cuidado de la piel">
+
+                    </div>
+
+                    <div class="feature-number">
+                        01
+                    </div>
+
+                    <div class="feature-icon">
+                        ✦
+                    </div>
+
+                    <h3>
+                        Ingredientes Naturales
+                    </h3>
+
+                    <p>
+                        Fórmulas inspiradas en ingredientes naturales
+                        para cuidar tu piel de manera delicada.
+                    </p>
+
+                </div>
+
+
+                <!-- CARACTERÍSTICA 2 -->
+                <div class="feature-card">
+
+                    <div class="feature-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=600&q=80"
+                            alt="Productos hidratantes para el cuidado facial">
+
+                    </div>
+
+                    <div class="feature-number">
+                        02
+                    </div>
+
+                    <div class="feature-icon">
+                        ♡
+                    </div>
+
+                    <h3>
+                        Hidratación Profunda
+                    </h3>
+
+                    <p>
+                        Productos pensados para aportar hidratación,
+                        suavidad y una sensación de frescura.
+                    </p>
+
+                </div>
+
+
+                <!-- CARACTERÍSTICA 3 -->
+                <div class="feature-card">
+
+                    <div class="feature-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=600&q=80"
+                            alt="Productos de belleza y skincare">
+
+                    </div>
+
+                    <div class="feature-number">
+                        03
+                    </div>
+
+                    <div class="feature-icon">
+                        ❋
+                    </div>
+
+                    <h3>
+                        Belleza Consciente
+                    </h3>
+
+                    <p>
+                        Creemos en una belleza responsable, consciente
+                        y comprometida con el bienestar.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        &copy; 2026 BELSTAR Skincare. Todos los derechos reservados.
+    </footer>
+
+</body>
+</html>
+```
